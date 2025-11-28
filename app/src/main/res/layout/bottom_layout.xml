@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/h_400"
+    >
+    <ImageView
+        android:id="@+id/anim_iv2"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/px100"
+        android:src="@drawable/animation1"
+        android:layout_gravity="top|center_horizontal"
+        />
+    <com.cantv.launcher.views.TvHorizontalGridView
+        android:id="@+id/grid_download"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/h_150"
+        android:layout_marginTop="@dimen/px100"
+        android:background="#ada65a"
+        />
+    <com.cantv.launcher.views.TvHorizontalGridView
+        android:id="@+id/grid_notdownload"
+        android:layout_below="@+id/grid_download"
+        android:layout_marginTop="@dimen/px340"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/h_150"
+        android:background="#987cac"
+        />
+
+</RelativeLayout>

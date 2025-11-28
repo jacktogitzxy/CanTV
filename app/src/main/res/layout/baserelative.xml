@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.cantv.launcher.views.TvRelativeLayoutAsGroup xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ider="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/baseview"
+    android:paddingLeft="25dp"
+    android:focusable="false"
+    ider:durationTranslate="5"
+    ider:boarderInt="20"
+    ider:scale="1.06"
+    ider:animationType="TRANSLATE"
+    ider:cursorRes="@drawable/flyimg"
+    >
+
+
+
+</com.cantv.launcher.views.TvRelativeLayoutAsGroup>

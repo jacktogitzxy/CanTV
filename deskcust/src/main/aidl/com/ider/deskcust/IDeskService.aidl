@@ -1,0 +1,20 @@
+// IDeskService.aidl
+package com.ider.deskcust;
+
+// Declare any non-default types here with import statements
+
+interface IDeskService {
+    /**
+     * Demonstrates some basic types that you can use as parameters
+     * and return values in AIDL.
+     */
+    void basicTypes(int anInt, long aLong, boolean aBoolean, float aFloat,
+            double aDouble, String aString);
+
+
+    void loadPageDetail(String url);
+
+
+    void loadPages(String baseurl);
+
+}

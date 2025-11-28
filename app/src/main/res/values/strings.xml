@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CanTV</string>
+    <string name="history">观看记录</string>
+    <string name="favorite">收藏</string>
+    <string name="login">尚未登录</string>
+    <string name="login_first">请您先登录</string>
+    <string name="vip">开通会员</string>
+    <string name="notify">消息</string>
+    <string name="settings">系统设置</string>
+    <string name="fileman">文件管理</string>
+    <string name="regist">注册</string>
+    <string name="allapp">全部应用</string>
+    <string name="myfunction">我的</string>
+    <string name="allapps">所有应用</string>
+    <string name="default_city">北京</string>
+    <string name="applist_title">应用程序（%d）</string>
+    <string name="applist_availabel_space">可用空间：%dM</string>
+    <drawable name="clr_normal">#c80808</drawable>
+    <drawable name="clr_pressed">#2ba3ff</drawable>
+
+</resources>

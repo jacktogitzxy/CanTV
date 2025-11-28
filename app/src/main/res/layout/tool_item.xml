@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    >
+
+    <ImageView
+        android:id="@+id/tool_icon"
+        android:focusable="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+    <com.cantv.launcher.views.FineSizeTextView
+        android:id="@+id/tool_label"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="@dimen/px15"
+        android:textSize="28sp"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:singleLine="true"
+        android:focusable="false"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever" />
+
+
+    <!--android:background="@drawable/test_log_bg"-->
+    <!--android:background="@drawable/rounded_view_bg"-->
+
+</FrameLayout>
